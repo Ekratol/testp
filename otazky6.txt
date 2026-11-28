@@ -1,0 +1,104 @@
+PREDMET;Přírodopis
+TRIDA;6
+NADPIS; Přírodopis 6. ročník – Planeta Země až prvoci
+
+ABCD; 1; Jaký je přibližný tvar planety Země?; Zploštělá koule (geoid) *; Dokonalá krychle; Plochý disk; Pravidelný jehlan
+ABCD; 1; Která planeta sluneční soustavy je třetí v pořadí od Slunce?; Země *; Mars; Venuše; Merkur
+ABCD; 1; Jak se nazývá pevný kamenný obal Země?; Litosféra *; Atmosféra; Hydrosféra; Biosféra
+ABCD; 1; Jak se nazývá vzdušný obal Země?; Atmosféra *; Hydrosféra; Pedosféra; Litosféra
+ABCD; 1; Jak se nazývá vodní obal Země?; Hydrosféra *; Biosféra; Atmosféra; Litosféra
+ABCD; 1; Jak se nazývá oživená část Země, kde žijí organismy?; Biosféra *; Litosféra; Hydrosféra; Stratosféra
+ABCD; 1; Který plyn má největší zastoupení v zemské atmosféře?; Dusík *; Kyslík; Oxid uhličitý; Vodík
+ABCD; 1; Kolik procent kyslíku je přibližně v zemské atmosféře?; Asi 21 % *; Asi 78 %; Asi 50 %; Asi 1 %
+ABCD; 1; Jak se nazývá přirozená oběžnice Země?; Měsíc *; Slunce; Mars; Polárka
+ABCD; 1; Co způsobuje střídání dne a noci na Zemi?; Otáčení Země kolem vlastní osy *; Oběh Země kolem Slunce; Oběh Měsíce kolem Země; Naklonění zemské osy
+ABCD; 1; Co způsobuje střídání ročních období na Zemi?; Oběh Země kolem Slunce a sklon zemské osy *; Otáčení Země kolem vlastní osy; Střídání přílivu a odlivu; Zatmění Měsíce
+ABCD; 1; Jaká je nejhlubší vrstva stavby Země?; Zemské jádro *; Zemská kůra; Zemský plášť; Atmosféra
+ABCD; 1; Která vrstva Země je nejtenčí a nachází se na povrchu?; Zemská kůra *; Zemské jádro; Zemský plášť; Astenosféra
+ABCD; 1; Jak se nazývá půdní obal Země?; Pedosféra *; Hydrosféra; Atmosféra; Biosféra
+ABCD; 1; Co je hlavní složkou zemského jádra?; Železo a nikl *; Křemík a hliník; Voda a led; Uhlík a kyslík
+ABCD; 1; Který plyn v horních vrstvách atmosféry chrání Zemi před škodlivým UV zářením?; Ozón *; Dusík; Metan; Argon
+ABCD; 1; Co je hlavním zdrojem energie pro život na Zemi?; Slunce *; Měsíc; Zemské jádro; Vítr
+ABCD; 1; Která věda se zabývá studiem živých organismů?; Biologie *; Geologie; Astronomie; Fyzika
+ABCD; 1; Co je základní stavební a funkční jednotkou všech živých organismů?; Buňka *; Atom; Molekula; Tkáň
+ABCD; 1; Který přístroj slouží k pozorování velmi malých objektů, jako jsou buňky?; Mikroskop *; Dalekohled; Barometr; Teploměr
+ABCD; 1; Kdo jako první pozoroval a pojmenoval buňku na řezu korkem?; Robert Hooke *; Jan Evangelista Purkyně; Charles Darwin; Gregor Mendel
+ABCD; 1; Kdo formuloval buněčnou teorii v 19. století (spolu s T. Schwannem a M. Schleidenem)?; Jan Evangelista Purkyně *; Isaac Newton; Louis Pasteur; Albert Einstein
+ABCD; 1; Která část buňky řídí všechny životní děje a nese dědičnou informaci?; Buněčné jádro *; Vakuola; Buněčná stěna; Cytoplazma
+ABCD; 1; Jak se nazývá rosolovitá tekutina, která vyplňuje vnitřek buňky?; Cytoplazma *; Chlorofyl; Celulóza; Plazma
+ABCD; 1; Která organela slouží v buňce k dýchání a získávání energie?; Mitochondrie *; Chloroplast; Vakuola; Ribozom
+ABCD; 1; Které buněčné struktury najdeme POUZE u rostlinné buňky (a ne u živočišné)?; Buněčná stěna, chloroplasty a velká vakuola *; Jádro a mitochondrie; Cytoplazmatická membrána a cytoplazma; Bičík a brvy
+ABCD; 1; K čemu slouží chloroplasty v rostlinné buňce?; K fotosyntéze *; K buněčnému dýchání; K pohybu buňky; K trávení potravy
+ABCD; 1; Jak se nazývá zelené barvivo v chloroplastech?; Chlorofyl *; Hemoglobin; Melanin; Karoten
+ABCD; 1; Co tvoří pevný obal na povrchu rostlinné buňky?; Buněčná stěna *; Cytoplazmatická membrána; Jaderná blána; Vakuola
+ABCD; 1; Která tenká blána obklopuje cytoplazmu u všech buněk a propouští látky dovnitř a ven?; Cytoplazmatická membrána *; Buněčná stěna; Vakuola; Pelikula
+ABCD; 1; Co je to vakuola v rostlinné buňce?; Zásobárna vody a rozpuštěných látek *; Řídicí centrum buňky; Místo výroby bílkovin; Pohybový orgán
+ABCD; 1; Jak se nazývají organismy tvořené pouze jedinou buňkou?; Jednobuněčné organismy *; Mnohobuněčné organismy; Bezobratlí; Obratlovci
+ABCD; 1; Jak se nazývají organismy tvořené velkým množstvím specializovaných buněk?; Mnohobuněčné organismy *; Jednobuněčné organismy; Viry; Bakterie
+ABCD; 1; Který z těchto projevů NENÍ znakem živých organismů?; Krystalizace *; Dýchání; Rozmnožování; Růst a vývoj
+ABCD; 1; Jak se nazývá proces, při kterém rostliny pomocí světla vyrábějí cukry a kyslík?; Fotosyntéza *; Dýchání; Kvašení; Trávení
+ABCD; 1; Který plyn rostliny spotřebovávají při fotosyntéze?; Oxid uhličitý *; Kyslík; Dusík; Vodík
+ABCD; 1; Který plyn rostliny uvolňují do ovzduší při fotosyntéze?; Kyslík *; Oxid uhličitý; Metan; Oxid uhelnatý
+ABCD; 1; Co je základním projevem života, díky kterému vznikají noví jedinci?; Rozmnožování *; Vylučování; Dráždivost; Pohyb
+ABCD; 1; Jak se nazývá schopnost organismů reagovat na podněty z okolí?; Dráždivost *; Dědičnost; Metabolismus; Růst
+ABCD; 1; Co jsou to viry?; Nebuněčné částice schopné rozmnožování jen v hostitelské buňce *; Jednobuněční živočichové; Drobné kvetoucí rostliny; Mnohobuněčné houby
+ABCD; 1; Proč nejsou viry považovány za plnohodnotné buňky?; Nemají vlastní buněčnou stavbu ani metabolismus *; Jsou příliš velké; Žijí pouze ve vodě; Mají příliš mnoho jader
+ABCD; 1; Které z těchto onemocnění způsobuje virus?; Chřipka *; Angína; Tuberkulóza; Borelióza
+ABCD; 1; Jak se nazývá nejznámější virové onemocnění přenášené klíšťaty?; Klíšťová encefalitida *; Lymská borelióza; Malárie; Spavá nemoc
+ABCD; 1; Jak se bráníme proti některým virovým nemocem (např. spalničkám nebo klíšťové encefalitidě)?; Očkováním *; Užíváním antibiotik; Pitím bylinkového čaje; Hladověním
+ABCD; 1; Účinkují antibiotika na virová onemocnění (např. na běžnou rýmu nebo chřipku)?; Ne, antibiotika působí jen na bakterie *; Ano, vždy; Ano, ale jen v létě; Pouze u zvířat
+ABCD; 1; Jaký tvar buňky mají kulovité bakterie (koky)?; Kulovitý *; Tyčinkovitý; Spirálovitý; Čtvercový
+ABCD; 1; Jak se nazývají tyčinkovité bakterie?; Bacily *; Koky; Spirily; Vibriony
+ABCD; 1; Mají bakterie ohraničené buněčné jádro?; Ne, jejich dědičná hmota je volně v cytoplazmě *; Ano, mají dvě jádra; Ano, velmi velké jádro; Nemají žádnou dědičnou hmotu
+ABCD; 1; Jak se nejčastěji rozmnožují bakterie?; Příčným dělením buňky *; Pohlavně pomocí květů; Kladením vajíček; Pučením
+ABCD; 1; Jak se nazývá klidové stadium bakterií, které jim umožňuje přežít nepříznivé podmínky?; Spora *; Kukla; Larva; Zygota
+ABCD; 1; Kterou z těchto nemocí způsobují bakterie?; Angína nebo angína spálová *; Chřipka; Plané neštovice; Příušnice
+ABCD; 1; Jaký význam mají hniložijné bakterie v přírodě?; Rozkládají odumřelé zbytky organismů na jednoduché látky *; Vyrábějí kyslík fotosyntézou; Způsobují zemětřesení; Opylují stromy
+ABCD; 1; Které bakterie žijí na kořenech bobovitých rostlin a vážou vzdušný dusík?; Hlízkové bakterie *; Mléčné bakterie; Hnilobné bakterie; Sirné bakterie
+ABCD; 1; Které bakterie se využívají při výrobě jogurtů, sýrů a kysaného zelí?; Bakterie mléčného kvašení *; Bakterie tetanu; Salmonely; Sinice
+ABCD; 1; Která nebezpečná bakterie způsobuje zánět mozkových blan nebo boreliózu (přenáší ji klíště)?; Borrelia (lymská borelióza) *; Virus chřipky; Treponema; Plasmodium
+ABCD; 1; Jak se jmenuje bakterie způsobující průjmové onemocnění ze zkažených vajec nebo masa?; Salmonela *; Laktobacil; Sinice; Kvasinka
+ABCD; 1; Co jsou to sinice?; Jednobuněčné organismy podobné bakteriím, které provádějí fotosyntézu *; Mnohobuněčné vodní rostliny; Drobní vodní korýši; Jedovaté houby
+ABCD; 1; Jaký jev způsobují přemnožené sinice v létě na rybnících a přehradách?; Vodní květ *; Kyselý déšť; Příliv; Zamrzání vody
+ABCD; 1; Proč je koupání ve vodě s přemnoženými sinicemi nebezpečné?; Sinice produkují jedovaté látky (toxiny) vyvolávající alergie a vyrážky *; Sinice koušou; Sinice snižují teplotu vody na nulu; Sinice pohlcují veškerou sůl
+ABCD; 1; Jak jednoduše poznáme v přírodě vodní květ sinic od zelených řas?; Sinice po nabrání do průhledné lahve vyplavou ke hladině jako zelená krupice *; Sinice jsou jasně červené; Sinice klesnou okamžitě ke dnu; Sinice svítí ve tmě
+ABCD; 1; Kam v systému živé přírody řadíme prvoky?; Mezi jednobuněčné eukaryotické organismy *; Mezi obratlovce; Mezi kvetoucí rostliny; Mezi viry
+ABCD; 1; Mají prvoci ve své buňce pravé ohraničené jádro?; Ano *; Ne; Pouze v zimě; Jen parazitické druhy
+ABCD; 1; Který z těchto organismů patří mezi prvoky?; Trepka velká *; Bakterie; Kapr obecný; Pampeliška
+ABCD; 1; Čím se pohybuje trepka velká?; Brvami (řasinkami) *; Jedním dlouhým bičíkem; Panožkami; Ploutvemi
+ABCD; 1; Čím se pohybuje a přijímá potravu měňavka velká?; Panožkami *; Brvami; Křídly; Svalnatou nohou
+ABCD; 1; Čím se pohybuje krásnoočko zelené?; Bičíkem *; Brvami; Panožkami; Nepohybuje se
+ABCD; 1; Proč má krásnoočko zelené v buňce chloroplasty?; Dokáže na světle provádět fotosyntézu *; Slouží mu k plavání; Pomáhají mu dýchat; Chytá jimi ryby
+ABCD; 1; Jak se nazývá červená světločivná skvrna u krásnoočka?; Stigma *; Vakuola; Buněčná ústa; Cysta
+ABCD; 1; Která organela v buňce prvoků slouží k odstraňování přebytečné vody?; Stažitelná vakuola *; Potravní vakuola; Jádro; Chloroplast
+ABCD; 1; Která organela v buňce prvoků slouží k trávení potravy?; Potravní vakuola *; Stažitelná vakuola; Stigma; Bičík
+ABCD; 1; Kolik jader má trepka velká?; Dvě (velké a malé) *; Žádné; Deset; Jedno
+ABCD; 1; Jak se trepka velká nejčastěji nepohlavně rozmnožuje?; Příčným dělením *; Pučením; Kladením vajíček; Výtrusy
+ABCD; 1; Jak se nazývá pohlavní proces u trepky velké, při kterém si vymění část malých jader?; Spájení (konjugace) *; Opylení; Kvašení; Klíčení
+ABCD; 1; Jak se nazývá pevný ochranný obal, který si prvoci vytvářejí v nepříznivých podmínkách?; Cysta *; Ulita; Krunýř; Kukla
+ABCD; 1; Který cizopasný prvok způsobuje spavou nemoc v Africe?; Trypanozoma spavičná *; Trepka velká; Měňavka velká; Vorticela
+ABCD; 1; Který hmyz přenáší původce spavé nemoci (trypanozomu)?; Moucha tse-tse *; Komár; Klíště; Včela
+ABCD; 1; Který cizopasný prvok způsobuje nebezpečnou tropickou nemoc malárii?; Zimnička *; Trepka; Krásnoočko; Bakterie
+ABCD; 1; Který živočich přenáší malárii na člověka?; Komár rodu Anopheles *; Moucha domácí; Blecha; Vosa
+ABCD; 1; Který cizopasný prvok může nakazit člověka od koček a je nebezpečný zejména pro těhotné ženy?; Toxoplazma (kokcidie) *; Trepka velká; Měňavka úplavičná; Krásnoočko
+ABCD; 1; Jak se jmenuje přisedlý nálevník tvaru zvonku na stažitelné stopce?; Vířenka *; Měňavka; Trypanozoma; Zimnička
+ABCD; 1; Do jaké skupiny prvoků patří trepka velká a vířenka?; Nálevníci *; Bičíkovci; Kořenonožci; Výtrusovci
+ABCD; 1; Do jaké skupiny prvoků patří měňavka velká?; Kořenonožci *; Nálevníci; Výtrusovci; Bičíkovci
+ABCD; 1; Do jaké skupiny prvoků patří krásnoočko a trypanozoma?; Bičíkovci *; Kořenonožci; Nálevníci; Výtrusovci
+ABCD; 1; Do jaké skupiny prvoků patří zimnička a kokcidie?; Výtrusovci *; Bičíkovci; Nálevníci; Kořenonožci
+ABCD; 1; Který mořský prvok z kořenonožců má vápenitou schránku a podílel se na tvorbě křídy?; Dírkonošec *; Trepka; Krásnoočko; Zimnička
+ABCD; 1; Kde nejčastěji najdeme volně žijící prvoky, jako je trepka velká?; Ve sladkých stojatých vodách (rybníky, kaluže) *; V suché poušti; V horké lávě; Ve vzduchu
+ABCD; 1; Jak si můžeme ve škole snadno vypěstovat trepky pro pozorování pod mikroskopem?; V senném nálevu *; V čistém lihu; Na suchém chlebu; V kuchyňské soli
+ABCD; 1; Jak se nazývá zpevněná pružná blána na povrchu těla trepky, která jí udržuje stálý tvar?; Pelikula *; Krunýř; Skořápka; Kůra
+ABCD; 1; Jakou funkci mají prvoci ve vodních ekosystémech?; Jsou součástí planktonu a potravou pro drobné vodní živočichy *; Vytvářejí korálové útesy; Zabíjejí velké ryby; Znečišťují oceány ropou
+ABCD; 1; Který prvok žije v trávicí soustavě přežvýkavců (např. krav) a pomáhá jim trávit celulózu?; Bachořec *; Zimnička; Trypanozoma; Krásnoočko
+ABCD; 1; Která z následujících možností správně řadí úrovně stavby těla od nejjednodušší po nejsložitější?; Buňka – pletivo/tkáň – orgán – orgánová soustava – organismus *; Orgán – buňka – tkáň – organismus – soustava; Organismus – buňka – orgán – tkáň – soustava; Tkáň – buňka – orgánová soustava – orgán – organismus
+ABCD; 1; Jak se nazývá soubor buněk stejného tvaru a funkce u živočichů?; Tkáň *; Pletivo; Orgán; Soustava
+ABCD; 1; Jak se nazývá soubor buněk stejného tvaru a funkce u rostlin?; Pletivo *; Tkáň; Sval; Kostra
+ABCD; 1; Co zkoumá věda zvaná cytologie?; Stavbu a funkci buňky *; Chování zvířat; Horniny a nerosty; Hvězdy a planety
+ABCD; 1; Jak se nazývá věda, která se zabývá tříděním organismů do systému?; Systematika (taxonomie) *; Ekologie; Anatomie; Genetika
+ABCD; 1; Který švédský přírodovědec zavedl dvouslovné pojmenování organismů (rodové a druhové jméno)?; Carl Linné *; Charles Darwin; Gregor Mendel; Louis Pasteur
+ABCD; 1; Jaký je správný příklad dvouslovného pojmenování organismu?; Trepka velká *; Trepka; Velká; Prvok
+ABCD; 1; Která z těchto skupin organismů NEPATŘÍ mezi eukaryota (nemá buněčné jádro)?; Bakterie *; Prvoci; Rostliny; Živočichové
+ABCD; 1; Co je hlavním rozdílem mezi rostlinnou a živočišnou buňkou?; Rostlinná buňka má buněčnou stěnu a chloroplasty, živočišná nikoliv *; Živočišná buňka má jádro, rostlinná ne; Rostlinná buňka nemá cytoplazmu; Živočišná buňka provádí fotosyntézu
+ABCD; 1; Proč je důležité mýt si ruce a pít jen nezávadnou vodu?; Chráníme se tím před nákazou bakteriemi, viry a parazitickými prvoky *; Abychom měli větší svaly; Protože voda obsahuje chlorofyl; Aby nám narostly ploutve
