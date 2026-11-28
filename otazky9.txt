@@ -1,6 +1,6 @@
 PREDMET;Přírodopis
 TRIDA;9
-NADPIS;Geologické vědy, minerály a prvky
+NADPIS; Přírodopis 9. ročník - Geologické vědy, minerály a prvky
 
 ABCD; 1; Která věda se zabývá stavbou, složením a vývojem Země?; Geologie*; Biologie; Astronomie; Meteorologie
 ABCD; 1; Která geologická věda zkoumá nerosty (minerály)?; Mineralogie*; Petrologie; Paleontologie; Seismologie
