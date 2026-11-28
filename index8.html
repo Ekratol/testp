@@ -503,7 +503,6 @@ document.getElementById("submit-btn").addEventListener("click", async () => {
     gradeBadge.className = `grade-badge grade-${String(grade).charAt(0)}`;
     document.getElementById("res-score").textContent = `Získáno: ${totalEarned} z ${totalMax} bodů (${pct} %)`;
     document.getElementById("res-code").textContent = `Čas odevzdání: ${timestamp} | Kontrolní kód: ${securityCode}`;
-
     document.getElementById("quiz-screen").classList.add("hidden");
     document.getElementById("result-screen").classList.remove("hidden");
     window.scrollTo(0, 0);
