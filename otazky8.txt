@@ -1,4 +1,7 @@
-NADPIS; Přírodopis 8. ročník – Etologie, tkáně, opěrná a svalová soustava (100 otázek)
+PREDMET;Přírodopis
+TRIDA;8
+NADPIS; Přírodopis 8. ročník – Etologie, tkáně, opěrná a svalová soustava
+
 
 [VARIANTA A]
 ABCD; 1; Která biologická věda se zabývá studiem chování živočichů v přirozeném prostředí?; Etologie *; Ekologie; Histologie; Fyziologie
