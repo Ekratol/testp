@@ -1,3 +1,5 @@
+PREDMET;Přírodopis
+TRIDA;9
 NADPIS; Geologické vědy a prvky (9. ročník)
 
 [VARIANTA A]
