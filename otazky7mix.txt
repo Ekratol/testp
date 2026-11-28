@@ -1,3 +1,5 @@
+PREDMET;Přírodopis
+TRIDA;7
 NADPIS; Přírodopis 7. ročník – Strunatci až ptáci
 
 [VARIANTA A]
