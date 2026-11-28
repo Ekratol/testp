@@ -5,7 +5,7 @@ NADPIS; Přírodopis 8. ročník – Etologie, tkáně, opěrná a svalová sous
 
 [VARIANTA A]
 ABCD; 1; Která biologická věda se zabývá studiem chování živočichů v přirozeném prostředí?; Etologie *; Ekologie; Histologie; Fyziologie
-ABCD; 1; Kdo z těchto vědců je zakladatelem etologie a proslavil se výzkumem vtištění (imprintingu) u hus?; Konrad Lorenz *; Charles Darwin; Gregor Mendel; Jan Evangelista Purkyně
+ABCD; 1; Kdo z těchto vědců je zakladatelem etologie?; Konrad Lorenz *; Charles Darwin; Gregor Mendel; Jan Evangelista Purkyně
 ABCD; 1; Jak se nazývá zvláštní forma rychlého a nevratného učení mláděte krátce po vylíhnutí či narození?; Vtištění (imprinting) *; Podmíněný reflex; Vhled; Zvykání (habituace)
 ABCD; 1; Které z následujících chování je u savců typicky vrozené (instinktivní)?; Sací reflex mláděte *; Reakce psa na povel sedni; Jízda medvěda na kole; Otevírání dveří kočkou
 ABCD; 1; Jak nazýváme chování, při kterém si živočich značkuje a brání své životní území?; Teritoriální chování *; Komfortní chování; Potravní chování; Mimikry
