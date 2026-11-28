@@ -1,3 +1,5 @@
+PREDMET;Přírodopis
+TRIDA;6
 NADPIS; Přírodopis 6. ročník – Od planety Země po prvoky
 
 [VARIANTA A]
