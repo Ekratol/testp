@@ -1,4 +1,6 @@
-NADPIS; Čtvrtletní písemná práce – Etologie, tkáně, opěrná a svalová soustava (8. ročník)
+PREDMET;Přírodopis
+TRIDA;8
+NADPIS; Přírodopis 8. třída – Etologie, tkáně, opěrná a svalová soustava
 
 [VARIANTA A]
 ABCD; 1; Co zkoumá věda zvaná etologie?; Chování živočichů v přirozeném prostředí *; Stavbu a funkci lidských tkání; Vývoj kostry obratlovců
