@@ -1,6 +1,6 @@
 PREDMET;Přírodopis
 TRIDA;9
-NADPIS; Geologické vědy a prvky (9. ročník)
+NADPIS; Přírodopis 9. ročník - Geologické vědy a prvky
 
 [VARIANTA A]
 ABCD; 1; Které tvrzení o nerostech a horninách je správné?; Hornina má rovnorodé složení a dá se zapsat jedním chemickým vzorcem.; Nerost (minerál) je rovnorodá přírodnina, kterou tvoří jeden prvek nebo sloučenina. *; Prvky mezi nerosty nepatří, protože se nevyskytují v přírodě samostatně.
