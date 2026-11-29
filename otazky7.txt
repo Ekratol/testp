@@ -13,17 +13,13 @@ ABCD; 1; Co u obratlovců během vývoje většinou nahradí strunu hřbetní?; 
 ABCD; 1; Která skupina NEPATŘÍ mezi obratlovce?; Ryby; Pláštěnci *; Plazi; Ptáci
 ABCD; 1; Jakou tělesnou teplotu mají ryby, obojživelníci a plazi?; Stálou; Proměnlivou (závislou na okolí) *; Vždy přesně 37 °C; Vyšší než ptáci
 ABCD; 1; Z čeho je tvořena kostra paryb (žraloků a rejnoků)?; Z tvrdých kostí; Z chrupavky *; Z vápence; Z chitinu
-ABCD; 1; Čím je kryto tělo žraloků?; Peřím; Plakoidními šupinami *; Hladkou kůží bez šupin; Rohovitými štítky
 ABCD; 1; Který z následujících živočichů je paryba?; Kapr obecný; Manta obrovská (rejnok) *; Sumec velký; Štika obecná
 ABCD; 1; Mají paryby plynový měchýř?; Ano, velmi velký; Ne, nemají *; Ano, ale jen v mládí; Pouze sladkovodní druhy
 ABCD; 1; Čím dýchají ryby?; Plícemi; Žábrami *; Vzdušnicemi; Pouze kůží
 ABCD; 1; K čemu slouží rybám plynový měchýř?; K trávení potravy; K nadnášení a udržení hloubky ve vodě *; K vylučování moči; K vnímání zvuku
-ABCD; 1; Jak se nazývá smyslový orgán na bocích ryb, kterým vnímají proudění vody?; Postranní čára *; Hmatové vousky; Skřele; Čichové jamky
-ABCD; 1; Co kryje žábry kostnatých ryb?; Krunýř; Skřele *; Ploutve; Blána
 ABCD; 1; Jak se nazývají samičí pohlavní buňky (vajíčka) ryb?; Mlmlíčí; Jikry *; Pulec; Potěr
 ABCD; 1; Která z těchto ryb je dravá?; Kapr obecný; Štika obecná *; Lín obecný; Tolstolobik bílý
-ABCD; 1; Která ryba táhne z řek do moře, aby se tam vytřela (rozmnožila)?; Losos obecný; Úhoř říční *; Pstruh potoční; Okoun říční
-ABCD; 1; Která ryba naopak táhne z moře do řek, aby se vytřela?; Losos obecný *; Úhoř říční; Treska obecná; Sleď obecný
+ABCD; 1; Která ryba táhne z moře do řek, aby se vytřela?; Losos obecný *; Úhoř říční; Treska obecná; Sleď obecný
 ABCD; 1; Kolik oddílů má srdce ryb?; Čtyři (2 síně, 2 komory); Dva (1 síň, 1 komoru) *; Tři (2 síně, 1 komoru); Jeden
 ABCD; 1; Která naše ryba má na hlavě dlouhé hmatové vousky a dorůstá obřích rozměrů?; Okoun říční; Sumec velký *; Plotice obecná; Candát obecný
 ABCD; 1; Čím je kryto tělo většiny našich sladkovodních ryb?; Kostěnými šupinami a slizem *; Chlupy; Krunýřem; Suchou šupinatou kůží
@@ -32,8 +28,6 @@ ABCD; 1; Jaká je kůže obojživelníků?; Suchá se šupinami; Holá, vlhká a
 ABCD; 1; Jak se nazývá larva žab?; Potěr; Pulec *; Housenka; Nymfa
 ABCD; 1; Čím dýchá pulec po vylíhnutí z vajíčka?; Plícemi; Žábrami *; Vzdušnicemi; Křídly
 ABCD; 1; Čím dýchá dospělý skokan zelený?; Žábrami; Plícemi a vlhkou kůží *; Pouze žábrami; Plynovým měchýřem
-ABCD; 1; Který obojživelník patří mezi ocasaté?; Skokan hnědý; Mlok skvrnitý *; Ropucha obecná; Rosnička zelená
-ABCD; 1; Který obojživelník patří mezi bezocasé?; Čolek obecný; Ropucha obecná *; Mlok skvrnitý; Axolotl mexický
 ABCD; 1; Která naše žába dokáže díky přísavkám na prstech šplhat po stromech a keřích?; Ropucha zelená; Rosnička zelená *; Kuňka obecná; Blatnice skvrnitá
 ABCD; 1; Co udělá kuňka obecná v nebezpečí?; Vystřelí jed z očí; Prohne se a ukáže pestře zbarvené (varovné) břicho *; Zahrabe se hluboko do skály; Začne hlasitě štěkat
 ABCD; 1; Jakou kůži má ropucha obecná ve srovnání se skokanem?; Hladkou a lesklou; Bradavičnatou a sušší *; Pokrytou peřím; Průhlednou
@@ -59,7 +53,6 @@ ABCD; 1; Který ještěr je proslulý schopností měnit barvu kůže a má nez�
 ABCD; 1; Z čeho se skládá krunýř želv?; Z měkké chrupavky; Ze srostlých kostí a rohovitých štítků *; Z ulity měkkýšů; Z pevného bahna
 ABCD; 1; Mají želvy zuby?; Ano, velmi ostré; Ne, mají ostré rohovitě čelisti *; Pouze mláďata; Jen mořské želvy
 ABCD; 1; Jak loví kořist hroznýši a krajty?; Uštknou ji jedem; Udusí ji ovinutím svého svalnatého těla *; Spolknou ji po kouscích; Omráčí ji ocasem
-ABCD; 1; Který plaz má nejdokonaleji vyvinuté srdce (téměř úplně rozdělené na čtyři části)?; Slepýš; Krokodýl *; Želva; Chameleon
 ABCD; 1; Čím se vyznačují vajíčka plazů oproti vajíčkům obojživelníků?; Kladou se do vody; Mají kožovitý nebo vápenitý obal a kladou se na souš *; Jsou průhledná a rosolovitá; Vznikají z nich pulci
 ABCD; 1; Který z těchto plazů je největší žijící ještěr na světě?; Gekon zední; Varan komodský *; Ještěrka živorodá; Slepýš křehký
 ABCD; 1; Jak hadi vnímají pachy ve svém okolí?; Pouze ušima; Rozeklaným jazykem, kterým přenášejí pachy k čichovému orgánu na patře *; Šupinami na břiše; Očima
@@ -70,13 +63,11 @@ ABCD; 1; Která želva žije vzácně i v přírodě České republiky?; Kareta 
 ABCD; 1; Jak se jmenovala obří pravěká skupina plazů, která vládla Zemi v druhohorách?; Trilobiti; Dinosauři *; Mamuti; Amoniti
 ABCD; 1; Co dělá užovka obojková, když nemůže uprchnout před nepřítelem?; Zaútočí a uštkne; Předstírá smrt (obrátí se břichem vzhůru a vyplázne jazyk) *; Vyletí na strom; Zahrabe se do kamení
 ABCD; 1; Který z těchto živočichů NENÍ plaz?; Krokodýl nilský; Mlok skvrnitý *; Kobra královská; Kareta obecná
-ABCD; 1; Jak se nazývá orgán na hlavě chřestýšů, kterým vnímají teplo své kořisti?; Tepločivné jamky *; Postranní čára; Hmatové vousky; Skřele
 ABCD; 1; Co znamená, že některé druhy plazů (např. ještěrka živorodá nebo zmije) jsou vejcoživorodé?; Mláďata se líhnou z vajíček těsně před nakladením nebo při něm *; Kladou vajíčka do ptačích hnízd; Mláďata rostou v krunýři; Nekladou žádná vajíčka
 ABCD; 1; Co pokrývá tělo všech ptáků?; Srst; Peří *; Šupiny po celém těle; Holá kůže
 ABCD; 1; V co se u ptáků přeměnily přední končetiny?; V ploutve; V křídla *; V klepeta; V tykadla
 ABCD; 1; Jakou tělesnou teplotu mají ptáci?; Proměnlivou; Stálou a vysokou (kolem 40–42 °C) *; Nulovou; Stejnou jako ryby
 ABCD; 1; Jaká je kostra létajících ptáků?; Velmi těžká a plná morku; Lehká, s dutými kostmi vyplněnými vzduchem *; Chrupavčitá; Bez páteře
-ABCD; 1; Jak se nazývá výrazný výběžek hrudní kosti létajících ptáků, na který se upínají létací svaly?; Hřeben kosti hrudní *; Lopatkoviště; Křídelní trn; Pařát
 ABCD; 1; Mají dnešní ptáci v zobáku zuby?; Ano, ostré špičáky; Ne, nemají zuby *; Ano, stoličky; Pouze dravci
 ABCD; 1; Která část trávicí soustavy ptáků slouží ke změkčení potravy (např. zrní)?; Vole *; Slepé střevo; Žlučník; Plíce
 ABCD; 1; Čím ptáci mechanicky rozmělňují potravu v žaludku, když nemají zuby?; Jazykem; Svalnatým žaludkem s pomocí spolknutých kamínků *; Vzdušnými vaky; Slinami
@@ -88,12 +79,9 @@ ABCD; 1; Jak se nazývají ptáci, kteří se líhnou slepí, holí a rodiče je
 ABCD; 1; Jak se nazývají ptáci, jejichž mláďata jsou po vylíhnutí opeřená a hned následují matku (např. kachny, kuřata)?; Krmiví; Nekrmiví *; Draví; Šplhavci
 ABCD; 1; Co je to hnízdní parazitismus, známý například u kukačky obecné?; Pták si staví hnízdo pod zemí; Samice klade vajíčka do hnízd jiných ptačích druhů, které mládě vychovají *; Pták žije v kožichu savců; Pták krade větvičky z cizích hnízd
 ABCD; 1; Který pták je největším žijícím ptákem na světě a neumí létat?; Tučňák císařský; Pštros dvouprstý *; Orel skalní; Čáp bílý
-ABCD; 1; Který pták je nejmenší na světě a dokáže létat i pozpátku?; Sýkora koňadra; Kolibřík *; Vrabec domácí; Králíček obecný
 ABCD; 1; Jak se jmenuje naše nejběžnější sova, která má v obličeji výrazný závoj a loví v noci hlodavce?; Káně lesní; Kalous ušatý (nebo puštík obecný) *; Poštolka obecná; Datel černý
-ABCD; 1; Proč mají sovy téměř neslyšný let?; Létají velmi vysoko; Mají měkké peří s třásnitými okraji letek *; Nemají ocasní pera; Létají jen plachtěním
 ABCD; 1; Který náš dravec se často třepotá na jednom místě ve vzduchu, když vyhlíží kořist?; Poštolka obecná *; Výr velký; Čáp černý; Kormorán velký
 ABCD; 1; Který pták patří mezi šplhavce a má dva prsty směřující dopředu a dva dozadu?; Vlaštovka obecná; Strakapoud velký *; Kachna divoká; Labuť velká
-ABCD; 1; Jaký tvar zobáku mají zrnožraví pěvci (např. vrabec, stehlík)?; Dlouhý a tenký jako pinzeta; Krátký, silný a kuželovitý na loupání semen *; Hákovitě zahnutý na trhání masa; Široký a plochý na cezení vody
 ABCD; 1; Který náš tažný pták si staví miskovité hnízdo z bláta a slin pod střechami budov?; Kos černý; Vlaštovka obecná *; Sýkora modřinka; Bažant obecný
 ABCD; 1; Který pták patří mezi stálé ptáky (neodlétá na zimu do teplých krajin)?; Vlaštovka obecná; Vrabec domácí *; Čáp bílý; Kukačka obecná
 ABCD; 1; Jak se nazývají ptáci, kteří na zimu odlétají do teplých krajin?; Stálí; Tažní *; Přelétaví; Domácí
