@@ -7,58 +7,28 @@ ABCD; 1; Která geologická věda zkoumá nerosty (minerály)?; Mineralogie*; Pe
 ABCD; 1; Která věda se zabývá studiem hornin?; Petrologie (petrografie)*; Mineralogie; Pedologie; Krystalografie
 ABCD; 1; Která věda zkoumá zkameněliny a vývoj života v geologické minulosti?; Paleontologie*; Stratigrafie; Tektonika; Geochemie
 ABCD; 1; Která geologická disciplína zkoumá zemětřesení?; Seismologie*; Vulkanologie; Hydrogeologie; Speleologie
-ABCD; 1; Jak se nazývá věda o sopkách a sopečné činnosti?; Vulkanologie*; Seismologie; Glaciologie; Limnologie
-ABCD; 1; Která věda se zabývá jeskyněmi a krasovými jevy?; Speleologie*; Pedologie; Geodézie; Kartografie
 ABCD; 1; Jak se jmenuje věda zkoumající půdy?; Pedologie*; Petrologie; Paleontologie; Mineralogie
 ABCD; 1; Která věda se zabývá podzemními vodami?; Hydrogeologie*; Meteorologie; Oceánografie; Glaciologie
-ABCD; 1; Která věda určuje stáří horninových vrstev a jejich časovou posloupnost?; Stratigrafie*; Krystalografie; Geofyzika; Tektonika
 ABCD; 1; Co je to minerál (nerost)?; Přírodní stejnorodá látka s přesným chemickým složením*; Směs více různých hornin; Umělá slitina kovů; Zkamenělý zbytek rostliny
 ABCD; 1; Co je to hornina?; Stejnorodá látka tvořená jedním prvkem; Nesourodá směs složená z jednoho nebo více minerálů*; Pouze sopečné sklo; Kapalná látka v zemském jádru
 ABCD; 1; Jak nazýváme nerosty, které nemají pravidelnou vnitřní krystalovou strukturu?; Beztvaré (amorfní)*; Krystalické; Štěpné; Magnetické
-ABCD; 1; Který z následujících minerálů je příkladem beztvarého (amorfního) nerostu?; Opál*; Křemen; Pyrit; Halit
 ABCD; 1; Jak se nazývá vnější pravidelný geometrický tvar minerálu?; Krystal*; Valoun; Žíla; Úlomek
 ABCD; 1; Ve které z 7 krystalových soustav krystalizuje sůl kamenná (halit)?; Krychlové (kubické)*; Šesterečné; Trojklonné; Jednoklonné
-ABCD; 1; Ve které krystalové soustavě krystalizuje křemen?; Šesterečné (klencové)*; Krychlové; Čtverečné; Kosočtverečné
 ABCD; 1; Co vyjadřuje Mohsova stupnice?; Relativní tvrdost minerálů*; Hustotu hornin; Teplotu tání kovů; Elektrickou vodivost
 ABCD; 1; Kolik stupňů má Mohsova stupnice tvrdosti?; 10*; 12; 7; 100
 ABCD; 1; Který minerál je nejměkčí na Mohsově stupnici (stupeň 1)?; Mastek*; Sůl kamenná; Sádrovec; Kalcit
 ABCD; 1; Který minerál je nejtvrdší na Mohsově stupnici (stupeň 10)?; Diamant*; Korund; Topaz; Křemen
-ABCD; 1; Jaký stupeň tvrdosti má na Mohsově stupnici sádrovec?; 2*; 1; 3; 4
 ABCD; 1; Jaký stupeň tvrdosti má na Mohsově stupnici kalcit?; 3*; 2; 5; 7
 ABCD; 1; Jaký stupeň tvrdosti má na Mohsově stupnici křemen?; 7*; 5; 6; 8
 ABCD; 1; Jaký stupeň tvrdosti má na Mohsově stupnici korund?; 9*; 8; 10; 7
-ABCD; 1; Čím lze rýpnout do minerálů o tvrdosti 1 a 2 (mastek, sádrovec)?; Nehtem*; Pouze diamantem; Sklem; Měděným drátem
-ABCD; 1; Jakou tvrdost na Mohsově stupnici má přibližně ocelový nůž nebo sklo?; 5 až 6*; 1 až 2; 8 až 9; 10
 ABCD; 1; Co je to štěpnost minerálů?; Schopnost minerálu lámat se podle rovných ploch*; Schopnost vést elektrický proud; Změna barvy na slunci; Rozpustnost ve vodě
 ABCD; 1; Jak se nazývá schopnost minerálu lámat se nepravidelně (např. u křemene)?; Lom*; Štěpnost; Vryp; Lesk
-ABCD; 1; Jaký typ lomu je typický pro křemen nebo pazourek?; Lasturnatý*; Zemitý; Vláknitý; Hákovitý
-ABCD; 1; Který minerál má dokonalou štěpnost a dá se loupat na tenké pružné lístky?; Slída (muskovit, biotit)*; Křemen; Magnetit; Pyrit
 ABCD; 1; Co je to vryp minerálu?; Barva prášku minerálu po otření o neglazovaný porcelán*; Škrábanec od nože na povrchu; Tvar krystalu; Lesk na čerstvém lomu
-ABCD; 1; Jakou barvu vrypu má minerál pyrit, i když je sám zlatožlutý?; Černou (zelenočernou)*; Zlatou; Bílou; Červenou
-ABCD; 1; Jakou barvu vrypu má minerál hematit (krevel)?; Červenohnědou (višňově červenou)*; Černou; Žlutou; Zelenou
 ABCD; 1; Jak se nazývá vlastnost minerálů odrážet světlo z povrchu?; Lesk*; Průhlednost; Barva; Štěpnost
-ABCD; 1; Jaký lesk má galenit nebo pyrit?; Kovový*; Skelný; Perleťový; Matný
-ABCD; 1; Jaký lesk je typický pro křemen nebo halit?; Skelný*; Kovový; Mastný; Hedvábný
-ABCD; 1; Jaký lesk má mastek?; Mastný (perleťový)*; Diamantový; Kovový; Zemitý
 ABCD; 1; Jak se označuje minerál, kterým světlo prochází a můžeme přes něj číst text?; Průhledný*; Průsvitný; Neprůhledný; Matný
 ABCD; 1; Jak se označuje minerál, který světlo propouští, ale obrysy předmětů za ním nejsou ostré?; Průsvitný*; Průhledný; Neprůhledný; Kovový
-ABCD; 1; Podle čeho dělíme minerály na barevné a zbarvené?; Barevné mají stálou vlastní barvu, zbarvené mění barvu podle příměsí*; Barevné jsou jen kovy, zbarvené jsou nekovy; Barevné svítí ve tmě; Rozdíl neexistuje
-ABCD; 1; Který minerál je typicky zbarvený (tvoří odrůdy jako ametyst, záhněda, citrín)?; Křemen*; Síra; Malachit; Azurit
-ABCD; 1; Jak se nazývá fialová odrůda křemene?; Ametyst*; Citrín; Růženín; Záhněda
-ABCD; 1; Jak se nazývá růžová odrůda křemene?; Růženín*; Ametyst; Křišťál; Jaspis
-ABCD; 1; Jak se nazývá bezbarvý, čirý krystal křemene?; Křišťál*; Záhněda; Citrín; Chalcedon
 ABCD; 1; Který minerál je příkladem barevného nerostu (je vždy žlutý)?; Síra*; Křemen; Kalcit; Fluorit
-ABCD; 1; Který minerál je typicky sytě zelený?; Malachit*; Azurit; Sádrovec; Halit
-ABCD; 1; Který minerál je typicky sytě modrý?; Azurit*; Malachit; Olivín; Síra
-ABCD; 1; Která fyzikální vlastnost je typická pro minerál magnetit?; Magnetismus (přitahuje střelku kompasu)*; Slaná chuť; Rozpustnost ve vodě; Pružnost
-ABCD; 1; Který minerál poznáme podle slané chuti a snadné rozpustnosti ve vodě?; Halit (sůl kamenná)*; Kalcit; Křemen; Baryt
-ABCD; 1; Jak reaguje minerál kalcit na kápnutí zředěné kyseliny chlorovodíkové?; Šumí (uvolňuje se oxid uhličitý)*; Okamžitě vzplane; Změní barvu na modrou; Nereaguje vůbec
-ABCD; 1; Jaká fyzikální vlastnost je typická pro minerál baryt (těživec)?; Velmi vysoká hustota (je nápadně těžký)*; Extrémní měkkost; Magnetismus; Hořlavost
-ABCD; 1; Jak se nazývá schopnost některých minerálů (např. fluoritu) světélkovat pod UV zářením?; Fluorescence (luminiscence)*; Štěpnost; Radioaktivita; Křehkost
-ABCD; 1; Který minerál je nebezpečný pro svou radioaktivitu a těžbu uranu?; Uraninit (smolinec)*; Grafit; Galenit; Sfalerit
 ABCD; 1; Z kolika chemických prvků se skládají minerály ze skupiny prvky?; Z jednoho chemického prvku*; Ze dvou prvků; Ze tří prvků; Z více než deseti prvků
-ABCD; 1; Který z těchto minerálů patří mezi ryzí kovy (prvky)?; Zlato*; Pyrit; Galenit; Hematit
-ABCD; 1; Který z těchto minerálů patří mezi ryzí nekovy (prvky)?; Síra*; Křemen; Kalcit; Halit
 ABCD; 1; Které dva minerály jsou tvořeny čistým uhlíkem (C)?; Diamant a grafit (tuha)*; Křemen a opál; Pyrit a markazit; Kalcit a aragonit
 ABCD; 1; Proč má diamant úplně jiné vlastnosti než grafit, když jsou oba z uhlíku?; Mají odlišné uspořádání atomů v krystalové mřížce*; Diamant obsahuje navíc železo; Grafit je kapalný; Diamant je umělý
 ABCD; 1; Který minerál z uhlíku je měkký, černý, otírá se a používá se do tužek?; Grafit (tuha)*; Diamant; Antracit; Křemen
@@ -72,33 +42,15 @@ ABCD; 1; Který kovový prvek má nejvyšší elektrickou a tepelnou vodivost ze
 ABCD; 1; Který drahý kov je velmi kujný, tažný a chemicky stálý (nerezaví)?; Zlato*; Železo; Sodík; Vápník
 ABCD; 1; Kde v přírodě se nejčastěji rýžuje ryzí zlato?; V říčních náplavech (štěrcích a píscích)*; V rašeliništích; V krasových jeskyních; V solných dolech
 ABCD; 1; Kde vzniká diamant v přírodě?; Ve velkých hloubkách za obrovského tlaku a teploty*; Na dně mělkých moří; Vysycháním slaných jezer; V říčních korytech
-ABCD; 1; Jak se nazývá vybroušený diamant?; Briliant*; Křišťál; Vltavín; Achát
-ABCD; 1; Jak se nazývá přírodní rtuť vyskytující se vzácně v přírodě?; Ryzí rtuť (jediný kapalný kov)*; Cinabarit; Galenit; Bauxit
 ABCD; 1; Který z následujících prvků se nachází v přírodě v ryzím stavu v okolí sopek?; Síra*; Halit; Sádrovec; Kalcit
-ABCD; 1; Který prvek je nejvíce zastoupen v zemské kůře (tvoří téměř polovinu její hmotnosti)?; Kyslík*; Železo; Zlato; Uhlík
-ABCD; 1; Který prvek je druhým nejrozšířenějším prvkem v zemské kůře?; Křemík*; Hliník; Vápník; Sodík
-ABCD; 1; Jak se nazývají vzájemné srůsty dvou nebo více krystalů téhož minerálu?; Krystalové srostlice (drúzy)*; Valouny; Zkameněliny; Vrstevnatost
-ABCD; 1; Jak se nazývá dutina v hornině vystlaná krystaly minerálů?; Geoda*; Kráter; Zlom; Pánev
 ABCD; 1; Co je to ruda?; Hornina obsahující minerály, z nichž se vyplatí získávat kovy*; Jakýkoliv barevný kámen; Zkamenělé dřevo; Sopečný popel
 ABCD; 1; Který minerál se lidově nazývá kočičí zlato?; Pyrit*; Galenit; Kalcit; Fluorit
 ABCD; 1; Jak se nazývá schopnost minerálu nechat se roztepat na tenké plíšky (typická pro ryzí kovy)?; Kujnost*; Křehkost; Štěpnost; Rozpustnost
-ABCD; 1; Který minerál je hlavní složkou vápenců a mramorů?; Kalcit*; Křemen; Živec; Slída
-ABCD; 1; Jaký chemický vzorec má křemen?; SiO2*; CaCO3; NaCl; FeS2
-ABCD; 1; Jaký chemický vzorec má sůl kamenná (halit)?; NaCl*; KCl; CaSO4; SiO2
-ABCD; 1; Jaký chemický vzorec má kalcit?; CaCO3*; SiO2; NaCl; Fe2O3
 ABCD; 1; Která vlastnost popisuje, jak minerál klade odpor proti vnikání cizího tělesa?; Tvrdost*; Hustota; Houževnatost; Pružnost
 ABCD; 1; Jak se nazývá schopnost minerálu vrátit se po ohnutí do původního tvaru (např. u slídy)?; Pružnost*; Křehkost; Kujnost; Štěpnost
 ABCD; 1; Co znamená, že je minerál křehký?; Při úderu kladivem se roztříští na úlomky*; Dá se ohýbat jako drát; Rozpouští se ve vodě; Přitahuje železo
-ABCD; 1; Který z těchto minerálů má dokonale krychlovou štěpnost (rozpadá se na malé krychličky)?; Galenit a halit*; Křemen a opál; Slída a mastek; Síra a zlato
 ABCD; 1; Který z těchto prvků je polokov a používá se v elektronice na výrobu čipů?; Křemík*; Síra; Zlato; Grafit
-ABCD; 1; Který minerál se v minulosti používal jako mazivo a dnes se z něj vyrábí pudry?; Mastek*; Křemen; Corund; Topaz
 ABCD; 1; Jak se nazývá věda, která zkoumá chemické složení Země a oběh prvků v ní?; Geochemie*; Geofyzika; Stratigrafie; Paleontologie
 ABCD; 1; Jak se nazývá věda zkoumající fyzikální vlastnosti Země (např. magnetické a tíhové pole)?; Geofyzika*; Geochemie; Mineralogie; Pedologie
-ABCD; 1; Která geologická věda zkoumá pohyby a stavbu zemské kůry (vrásy, zlomy)?; Tektonika (strukturní geologie)*; Vulkanologie; Speleologie; Glaciologie
-ABCD; 1; Jak se nazývá věda zabývající se ledovci a zaledněním?; Glaciologie*; Hydrogeologie; Seismologie; Petrologie
-ABCD; 1; Který prvek dodává ametystu jeho fialové zbarvení?; Železo (a mangan)*; Zlato; Uhlík; Sodík
-ABCD; 1; Který prvek způsobuje červenou barvu některých minerálů a hornin (např. hematitu)?; Železo*; Měď; Stříbro; Zinek
-ABCD; 1; Který kovový prvek dodává malachitu a azuritu jejich typickou zelenou a modrou barvu?; Měď*; Železo; Olovo; Hliník
-ABCD; 1; Jak se nazývá jemnozrnná páskovaná odrůda křemene (chalcedonu) vznikající v dutinách vyvřelých hornin?; Achát*; Křišťál; Záhněda; Opál
-ABCD; 1; Co platí o minerálu, který rýpe do křemene (tvrdost 7), ale sám je rýpán korundem (tvrdost 9)?; Má tvrdost 8 (je to např. topaz)*; Má tvrdost 5; Má tvrdost 10; Má tvrdost 2
-ABCD; 1; Proč je důležité znát vlastnosti minerálů?; Pro jejich správné určení a praktické využití v průmyslu*; Pouze pro sběratele známek; Abychom věděli, jaké bude počasí; Kvůli určování stáří stromů
+
+
