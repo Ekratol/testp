@@ -42,10 +42,7 @@ ABCD; 1; Který kovový prvek má nejvyšší elektrickou a tepelnou vodivost ze
 ABCD; 1; Který drahý kov je velmi kujný, tažný a chemicky stálý (nerezaví)?; Zlato*; Železo; Sodík; Vápník
 ABCD; 1; Kde v přírodě se nejčastěji rýžuje ryzí zlato?; V říčních náplavech (štěrcích a píscích)*; V rašeliništích; V krasových jeskyních; V solných dolech
 ABCD; 1; Kde vzniká diamant v přírodě?; Ve velkých hloubkách za obrovského tlaku a teploty*; Na dně mělkých moří; Vysycháním slaných jezer; V říčních korytech
-ABCD; 1; Který z následujících prvků se nachází v přírodě v ryzím stavu v okolí sopek?; Síra*; Halit; Sádrovec; Kalcit
 ABCD; 1; Co je to ruda?; Hornina obsahující minerály, z nichž se vyplatí získávat kovy*; Jakýkoliv barevný kámen; Zkamenělé dřevo; Sopečný popel
-ABCD; 1; Který minerál se lidově nazývá kočičí zlato?; Pyrit*; Galenit; Kalcit; Fluorit
-ABCD; 1; Jak se nazývá schopnost minerálu nechat se roztepat na tenké plíšky (typická pro ryzí kovy)?; Kujnost*; Křehkost; Štěpnost; Rozpustnost
 ABCD; 1; Která vlastnost popisuje, jak minerál klade odpor proti vnikání cizího tělesa?; Tvrdost*; Hustota; Houževnatost; Pružnost
 ABCD; 1; Jak se nazývá schopnost minerálu vrátit se po ohnutí do původního tvaru (např. u slídy)?; Pružnost*; Křehkost; Kujnost; Štěpnost
 ABCD; 1; Co znamená, že je minerál křehký?; Při úderu kladivem se roztříští na úlomky*; Dá se ohýbat jako drát; Rozpouští se ve vodě; Přitahuje železo
