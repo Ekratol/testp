@@ -28,7 +28,6 @@ ABCD; 1; K čemu slouží chloroplasty v rostlinné buňce?; K fotosyntéze *; K
 ABCD; 1; Jak se nazývá zelené barvivo v chloroplastech?; Chlorofyl *; Hemoglobin; Melanin; Karoten
 ABCD; 1; Co tvoří pevný obal na povrchu rostlinné buňky?; Buněčná stěna *; Cytoplazmatická membrána; Jaderná blána; Vakuola
 ABCD; 1; Která tenká blána obklopuje cytoplazmu u všech buněk a propouští látky dovnitř a ven?; Cytoplazmatická membrána *; Buněčná stěna; Vakuola; Pelikula
-ABCD; 1; Co je to vakuola v rostlinné buňce?; Zásobárna vody a rozpuštěných látek *; Řídicí centrum buňky; Místo výroby bílkovin; Pohybový orgán
 ABCD; 1; Jak se nazývají organismy tvořené pouze jedinou buňkou?; Jednobuněčné organismy *; Mnohobuněčné organismy; Bezobratlí; Obratlovci
 ABCD; 1; Jak se nazývají organismy tvořené velkým množstvím specializovaných buněk?; Mnohobuněčné organismy *; Jednobuněčné organismy; Viry; Bakterie
 ABCD; 1; Který z těchto projevů NENÍ znakem živých organismů?; Krystalizace *; Dýchání; Rozmnožování; Růst a vývoj
@@ -40,39 +39,22 @@ ABCD; 1; Jak se nazývá schopnost organismů reagovat na podněty z okolí?; Dr
 ABCD; 1; Co jsou to viry?; Nebuněčné částice schopné rozmnožování jen v hostitelské buňce *; Jednobuněční živočichové; Drobné kvetoucí rostliny; Mnohobuněčné houby
 ABCD; 1; Proč nejsou viry považovány za plnohodnotné buňky?; Nemají vlastní buněčnou stavbu ani metabolismus *; Jsou příliš velké; Žijí pouze ve vodě; Mají příliš mnoho jader
 ABCD; 1; Které z těchto onemocnění způsobuje virus?; Chřipka *; Angína; Tuberkulóza; Borelióza
-ABCD; 1; Jak se nazývá nejznámější virové onemocnění přenášené klíšťaty?; Klíšťová encefalitida *; Lymská borelióza; Malárie; Spavá nemoc
 ABCD; 1; Jak se bráníme proti některým virovým nemocem (např. spalničkám nebo klíšťové encefalitidě)?; Očkováním *; Užíváním antibiotik; Pitím bylinkového čaje; Hladověním
 ABCD; 1; Účinkují antibiotika na virová onemocnění (např. na běžnou rýmu nebo chřipku)?; Ne, antibiotika působí jen na bakterie *; Ano, vždy; Ano, ale jen v létě; Pouze u zvířat
 ABCD; 1; Jak se nejčastěji rozmnožují bakterie?; Příčným dělením buňky *; Pohlavně pomocí květů; Kladením vajíček; Pučením
-ABCD; 1; Jak se nazývá klidové stadium bakterií, které jim umožňuje přežít nepříznivé podmínky?; Spora *; Kukla; Larva; Zygota
 ABCD; 1; Kterou z těchto nemocí způsobují bakterie?; Angína nebo angína spálová *; Chřipka; Plané neštovice; Příušnice
 ABCD; 1; Jaký význam mají hniložijné bakterie v přírodě?; Rozkládají odumřelé zbytky organismů na jednoduché látky *; Vyrábějí kyslík fotosyntézou; Způsobují zemětřesení; Opylují stromy
-ABCD; 1; Které bakterie žijí na kořenech bobovitých rostlin a vážou vzdušný dusík?; Hlízkové bakterie *; Mléčné bakterie; Hnilobné bakterie; Sirné bakterie
-ABCD; 1; Které bakterie se využívají při výrobě jogurtů, sýrů a kysaného zelí?; Bakterie mléčného kvašení *; Bakterie tetanu; Salmonely; Sinice
 ABCD; 1; Která nebezpečná bakterie způsobuje boreliózu (přenáší ji klíště)?; Borrelia (lymská borelióza) *; Virus chřipky; Treponema; Plasmodium
 ABCD; 1; Co jsou to sinice?; Jednobuněčné organismy podobné bakteriím, které provádějí fotosyntézu *; Mnohobuněčné vodní rostliny; Drobní vodní korýši; Jedovaté houby
 ABCD; 1; Jaký jev způsobují přemnožené sinice v létě na rybnících a přehradách?; Vodní květ *; Kyselý déšť; Příliv; Zamrzání vody
 ABCD; 1; Proč je koupání ve vodě s přemnoženými sinicemi nebezpečné?; Sinice produkují jedovaté látky (toxiny) vyvolávající alergie a vyrážky *; Sinice koušou; Sinice snižují teplotu vody na nulu; Sinice pohlcují veškerou sůl
-ABCD; 1; Jak jednoduše poznáme v přírodě vodní květ sinic od zelených řas?; Sinice po nabrání do průhledné lahve vyplavou ke hladině jako zelená krupice *; Sinice jsou jasně červené; Sinice klesnou okamžitě ke dnu; Sinice svítí ve tmě
 ABCD; 1; Kam v systému živé přírody řadíme prvoky?; Mezi jednobuněčné eukaryotické organismy *; Mezi obratlovce; Mezi kvetoucí rostliny; Mezi viry
 ABCD; 1; Který z těchto organismů patří mezi prvoky?; Trepka velká *; Bakterie; Kapr obecný; Pampeliška
 ABCD; 1; Čím se pohybuje trepka velká?; Brvami (řasinkami) *; Jedním dlouhým bičíkem; Panožkami; Ploutvemi
-ABCD; 1; Čím se pohybuje a přijímá potravu měňavka velká?; Panožkami *; Brvami; Křídly; Svalnatou nohou
-ABCD; 1; Čím se pohybuje krásnoočko zelené?; Bičíkem *; Brvami; Panožkami; Nepohybuje se
-ABCD; 1; Proč má krásnoočko zelené v buňce chloroplasty?; Dokáže na světle provádět fotosyntézu *; Slouží mu k plavání; Pomáhají mu dýchat; Chytá jimi ryby
 ABCD; 1; Která organela v buňce prvoků slouží k trávení potravy?; Potravní vakuola *; Stažitelná vakuola; Stigma; Bičík
 ABCD; 1; Kolik jader má trepka velká?; Dvě (velké a malé) *; Žádné; Deset; Jedno
 ABCD; 1; Jak se trepka velká nejčastěji nepohlavně rozmnožuje?; Příčným dělením *; Pučením; Kladením vajíček; Výtrusy
-ABCD; 1; Jak se nazývá pevný ochranný obal, který si prvoci vytvářejí v nepříznivých podmínkách?; Cysta *; Ulita; Krunýř; Kukla
-ABCD; 1; Který cizopasný prvok způsobuje spavou nemoc v Africe?; Trypanozoma spavičná *; Trepka velká; Měňavka velká; Vorticela
-ABCD; 1; Který cizopasný prvok způsobuje nebezpečnou tropickou nemoc malárii?; Zimnička *; Trepka; Krásnoočko; Bakterie
-ABCD; 1; Který živočich přenáší malárii na člověka?; Komár rodu Anopheles *; Moucha domácí; Blecha; Vosa
 ABCD; 1; Do jaké skupiny prvoků patří trepka velká a vířenka?; Nálevníci *; Bičíkovci; Kořenonožci; Výtrusovci
-ABCD; 1; Do jaké skupiny prvoků patří měňavka velká?; Kořenonožci *; Nálevníci; Výtrusovci; Bičíkovci
-ABCD; 1; Do jaké skupiny prvoků patří krásnoočko a trypanozoma?; Bičíkovci *; Kořenonožci; Nálevníci; Výtrusovci
-ABCD; 1; Do jaké skupiny prvoků patří zimnička a kokcidie?; Výtrusovci *; Bičíkovci; Nálevníci; Kořenonožci
-ABCD; 1; Kde nejčastěji najdeme volně žijící prvoky, jako je trepka velká?; Ve sladkých stojatých vodách (rybníky, kaluže) *; V suché poušti; V horké lávě; Ve vzduchu
-ABCD; 1; Který prvok žije v trávicí soustavě přežvýkavců (např. krav) a pomáhá jim trávit celulózu?; Bachořec *; Zimnička; Trypanozoma; Krásnoočko
 ABCD; 1; Jaký je správný příklad dvouslovného pojmenování organismu?; Trepka velká *; Trepka; Velká; Prvok
 ABCD; 1; Co je hlavním rozdílem mezi rostlinnou a živočišnou buňkou?; Rostlinná buňka má buněčnou stěnu a chloroplasty, živočišná nikoliv *; Živočišná buňka má jádro, rostlinná ne; Rostlinná buňka nemá cytoplazmu; Živočišná buňka provádí fotosyntézu
 ABCD; 1; Proč je důležité mýt si ruce a pít jen nezávadnou vodu?; Chráníme se tím před nákazou bakteriemi, viry a parazitickými prvoky *; Abychom měli větší svaly; Protože voda obsahuje chlorofyl; Aby nám narostly ploutve
