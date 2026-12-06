@@ -539,12 +539,16 @@ clearInterval(window.mujCasovac);
     // --- ODESLÁNÍ DO GOOGLE TABULKY ---
     const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxvUn02Dl_Jhgeqc0x4VGkO5r4gBkwmz-pHUWl83mvX1xn67q3Eu1Jkp4k8MzLJ8VWN/exec";
 
+    // Načte kompletní viditelný text z obrazovky výsledků (včetně všech otázek a odpovědí)
+    const celyVysledekText = document.getElementById("result-screen").innerText;
+
     const sheetData = {
         jmeno: `${name} ${surname}`,
         spravne: correctCount,
         procenta: pct,
         znamka: grade,
-        trida: sClass
+        trida: sClass,
+        podrobnosti: celyVysledekText
     };
 
     fetch(SCRIPT_URL, {
