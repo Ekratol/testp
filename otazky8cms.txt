@@ -1,0 +1,41 @@
+PREDMET;Přírodopis
+TRIDA;8
+NADPIS;Přírodopis 8. ročník – Oběhová a mízní soustava
+
+
+[VARIANTA A]
+ABCD; 1; Jak se nazývá tekutá složka krve (nažloutlá tekutina)?; Krevní plazma *; Míza; Tkáňový mok; Žluč
+ABCD; 1; Které krevní buňky přenášejí kyslík z plic do celého těla?; Červené krvinky *; Bílé krvinky; Krevní destičky; Nervové buňky
+ABCD; 1; Jak se jmenuje červené krevní barvivo, které na sebe váže kyslík?; Hemoglobin *; Chlorofyl; Melanin; Keratin
+ABCD; 1; Který prvek je nezbytný pro tvorbu červeného krevního barviva?; Železo *; Vápník; Hořčík; Sodík
+ABCD; 1; Které krevní buňky chrání tělo před infekcí a ničí bakterie či viry?; Bílé krvinky *; Červené krvinky; Krevní destičky; Svalové buňky
+ABCD; 1; Jak se nazývají buněčná tělíska, která zajišťují srážení krve při poranění?; Krevní destičky *; Červené krvinky; Bílé krvinky; Mízní uzliny
+ABCD; 1; Kde v lidském těle vznikají nové krevní buňky?; V červené kostní dřeni *; V srdci; V játrech; V plicích
+ABCD; 1; Která krevní skupina je univerzálním dárcem (lze ji podat komukoliv)?; Skupina 0 *; Skupina AB; Skupina A; Skupina B
+ABCD; 1; Jaké čtyři základní krevní skupiny rozlišujeme v systému AB0?; A, B, AB, 0 *; A, B, C, D; A, B, C, 0; X, Y, Z, 0
+ABCD; 1; Jak se označuje důležitý znak na červených krvinkách, který může být pozitivní (+) nebo negativní (-)?; Rh faktor *; Krevní tlak; Tepová frekvence; Mízní oběh
+ABCD; 1; Kolik dutin (oddílů) má lidské srdce?; Čtyři (dvě síně a dvě komory) *; Dvě (jednu síň a jednu komoru); Tři (dvě síně a jednu komoru); Pět (tři síně a dvě komory)
+ABCD; 1; Co brání zpětnému toku krve mezi síněmi a komorami srdce?; Chlopně *; Tepny; Vlásečnice; Mízní uzliny
+ABCD; 1; Jak se jmenují cévy, které vedou krev vždy směrem od srdce?; Tepny *; Žíly; Vlásečnice; Mízovody
+ABCD; 1; Jak se jmenují cévy, které vedou krev vždy směrem do srdce?; Žíly *; Tepny; Vlásečnice; Průdušky
+ABCD; 1; Které nejtenčí cévy v těle umožňují výměnu látek a plynů mezi krví a buňkami?; Vlásečnice *; Tepny; Žíly; Srdečnice
+ABCD; 1; Jak se nazývá největší tepna v lidském těle, která vystupuje z levé srdeční komory?; Srdečnice (aorta) *; Horní dutá žíla; Plicní tepna; Krkavice
+ABCD; 1; Které tepny zásobují kyslíkem a živinami samotný srdeční sval?; Věnčité (koronární) tepny *; Plicní tepny; Krční tepny; Stehenní tepny
+ABCD; 1; Odkud a kam vede malý (plicní) krevní oběh?; Ze srdce do plic a zpět do srdce *; Ze srdce do mozku a zpět do srdce; Ze srdce do jater a zpět do srdce; Ze srdce do celého těla a zpět
+ABCD; 1; Jaká krev teče v plicních žilách směrem do levé síně srdeční?; Okysličená *; Odkysličená; Pouze krevní plazma; Míza
+ABCD; 1; Jaká je přibližná klidová tepová frekvence dospělého člověka za jednu minutu?; 60–80 tepů *; 10–20 tepů; 140–160 tepů; 200–220 tepů
+ABCD; 1; Jak se nazývá bezbarvá až nažloutlá tekutina proudící v mízních cévách?; Míza (lymfa) *; Krevní plazma; Žluč; Pot
+ABCD; 1; Z jaké tekutiny v těle vzniká míza?; Z tkáňového moku *; Z žaludečních šťáv; Z moči; Ze slin
+ABCD; 1; Jak se nazývají drobné oválné útvary v průběhu mízních cév, které filtrují mízu a zachycují bakterie?; Mízní uzliny *; Krevní destičky; Srdeční chlopně; Vlásečnice
+ABCD; 1; Který největší mízní orgán v těle je uložen v levé horní části břicha a odbourává staré červené krvinky?; Slezina *; Brzlík; Játra; Slinivka břišní
+ABCD; 1; Který mízní orgán leží za hrudní kostí, je největší v dětství a v dospělosti zakrňuje?; Brzlík *; Slezina; Krční mandle; Slepé střevo
+ABCD; 1; Které párové mízní orgány v krku zachycují choroboplodné zárodky vdechnuté ústy nebo nosem?; Krční mandle *; Štítná žláza; Hlasivky; Příštítná tělíska
+ABCD; 1; Jak se nazývá schopnost organismu bránit se proti cizorodým látkám a původcům nemocí?; Imunita *; Trávení; Vylučování; Dýchání
+ABCD; 1; Jak se odborně nazývá chudokrevnost, při které má člověk nedostatek červených krvinek nebo hemoglobinu?; Anémie *; Leukémie; Hemofilie; Trombóza
+ABCD; 1; Jak se nazývá nádorové onemocnění krve, při kterém se nekontrolovaně množí nezralé bílé krvinky?; Leukémie *; Anémie; Hypertenze; Angína pektoris
+ABCD; 1; Jak se jmenuje dědičná porucha srážlivosti krve, při které hrozí silné krvácení i z drobného poranění?; Hemofilie *; Anémie; Ateroskleróza; Infarkt
+ABCD; 1; Jak se odborně nazývá vysoký krevní tlak?; Hypertenze *; Hypotenze; Leukémie; Artritida
+ABCD; 1; Jak se nazývá onemocnění cév (kornatění tepen), při kterém se do stěn cév ukládají tuky a cholesterol?; Ateroskleróza *; Hemofilie; Leukémie; Zánět průdušek
+ABCD; 1; Jak se nazývají rozšířené a zprohýbané žíly nejčastěji na dolních končetinách způsobené oslabením žilních chlopní?; Křečové žíly (varixy) *; Tepny; Vlásečnice; Mízní uzliny
+ABCD; 1; Který zlozvyk a životní styl nejvíce přispívá ke vzniku nemocí srdce a cév?; Kouření, nedostatek pohybu a tučná strava *; Pravidelná chůze a dostatek spánku; Pití čisté vody a konzumace zeleniny; Pobyt na čerstvém vzduchu
+
