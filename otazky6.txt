@@ -1,0 +1,55 @@
+PREDMET;Přírodopis
+TRIDA;6
+NADPIS;Přírodopis 6. ročník – Rostliny (stélkaté, vyšší, semenné, fotosyntéza a dýchání)
+
+[VARIANTA A]
+ABCD; 1; Jak se nazývá tělo nižších (stélkatých) rostlin, které není rozlišeno na kořen, stonek a listy?; Stélka *; Oddenek; Kmen; Kořenový systém
+ABCD; 1; Které organismy patří mezi stélkaté (nižší) rostliny?; Řasy *; Mechorosty; Kapraďorosty; Krytosemenné rostliny
+ABCD; 1; Kde nejčastěji žijí řasy?; Ve vodě (sladké i slané) nebo na vlhkých místech *; Pouze na suchých pouštích; V hlubokých podzemních jeskyních bez světla; Pouze v korunách jehličnatých stromů
+ABCD; 1; Jak se jmenuje zelená jednobuněčná řasa, která žije v loužích, rybnících nebo tvoří zelený povlak na kůře stromů?; Zelenivka *; Ploník; Kapraď samec; Borovice lesní
+ABCD; 1; Která řasa se pěstuje pro výrobu zdravých potravinových doplňků (např. zelených tablet)?; Chlorella *; Křemelina; Rašeliník; Přeslička
+ABCD; 1; Jak se nazývají drobné jednobuněčné řasy s křemičitou schránkou, ze kterých vznikla hornina křemelina?; Rozsivky *; Ruduchy; Chaluhy; Mechy
+ABCD; 1; Které mnohobuněčné mořské řasy mají hnědou barvu a mohou dorůstat délky desítek metrů?; Chaluhy *; Zelenivky; Rozsivky; Játrovky
+ABCD; 1; Která látka se získává z červených mořských řas (ruduch) a používá se v potravinářství k želírování (např. na dorty)?; Agar *; Škrob; Celulóza; Pryskyřice
+ABCD; 1; Co patří mezi hlavní části těla vyšších rostlin (cévnatých)?; Kořen, stonek a list *; Stélka, plodnice a výtrusnice; Hlavička, krček a bičík; Klobouk, třeň a podhoubí
+ABCD; 1; Jak se nazývají pletiva ve vyšších rostlinách, která rozvádějí vodu a živiny po celém těle?; Cévní svazky *; Průduchy; Výtrusnice; Stélky
+ABCD; 1; Která skupina vyšších rostlin má tělo rozlišené na lodyžku, lístky a příchytná vlákna (nemá pravé kořeny ani cévní svazky)?; Mechorosty *; Kapraďorosty; Nahosemenné rostliny; Krytosemenné rostliny
+ABCD; 1; Čím se rozmnožují mechorosty a kapraďorosty?; Výtrusy *; Semeny; Plody; Květy
+ABCD; 1; Který náš známý mech tvoří v lesích vysoké zelené polštáře a na vrcholu má tobolku s výtrusy?; Ploník ztenčený *; Rašeliník; Kapraď samec; Přeslička rolní
+ABCD; 1; Který mech roste v bažinách, dokáže nasát obrovské množství vody a vzniká z něj rašelina?; Rašeliník *; Bělomech; Ploník; Haserka
+ABCD; 1; Které tři skupiny rostlin řadíme mezi kapraďorosty?; Kapradiny, přesličky a plavuně *; Řasy, mechy a játrovky; Borovice, smrky a jedle; Trávy, keře a stromy
+ABCD; 1; Kde najdeme výtrusnice (výtrusné kupky) u kapradiny (např. u kapradě samce)?; Na spodní straně listů *; Uvnitř kořenů; Na vrcholu květu; Uvnitř šišky
+ABCD; 1; Který kapraďorost má článkovaný dutý stonek a na jaře vytváří nezelenou jarní lodyhu s výtrusnicovým klasem?; Přeslička rolní *; Kapraď samec; Plavuň vidlačka; Rašeliník
+ABCD; 1; Která fosilní surovina vznikla v pravěku ze stromovitých kapraďorostů (plavuní, přesliček a kapradin)?; Černé uhlí *; Ropa; Kuchyňská sůl; Vápenec
+ABCD; 1; Čím se rozmnožují semenné rostliny?; Semeny *; Pouze výtrusy; Dělením stélky; Pučením
+ABCD; 1; Na jaké dvě hlavní skupiny dělíme semenné rostliny?; Nahosemenné a krytosemenné *; Stélkaté a cévnaté; Mechorosty a kapraďorosty; Řasy a houby
+ABCD; 1; Proč se jehličnanům (např. smrku a borovici) říká nahosemenné rostliny?; Jejich vajíčka (a později semena) leží volně („nahá“) na šupinách šišek *; Nemají vůbec žádná semena; Jejich semena jsou ukrytá uvnitř šťavnatého plodu; Rostou jen na holých skalách
+ABCD; 1; Který náš jediný domácí jehličnatý strom na zimu opadává?; Modřín opadavý *; Smrk ztepilý; Borovice lesní; Jedle bělokorá
+ABCD; 1; Který jehličnan má jehlice rostoucí po dvou ve svazečku a oranžovou borku v horní části kmene?; Borovice lesní *; Smrk ztepilý; Jedle bělokorá; Tis červený
+ABCD; 1; Který jehličnan má ploché jehlice se dvěma bílými proužky vespod a šišky rostoucí vzpřímeně nahoru?; Jedle bělokorá *; Smrk ztepilý; Borovice lesní; Modřín opadavý
+ABCD; 1; Který jehličnan má šišky visící směrem dolů a pichlavé jehlice rostoucí jednotlivě kolem větvičky?; Smrk ztepilý *; Jedle bělokorá; Borovice lesní; Modřín opadavý
+ABCD; 1; Který náš jehličnatý keř nebo strom je celý prudce jedovatý (kromě červeného míšku kolem semene) a nemá pryskyřici?; Tis červený *; Jalovec obecný; Smrk ztepilý; Borovice kleč
+ABCD; 1; Kde jsou uložena semena u krytosemenných rostlin?; Uvnitř plodu (vzniklého z pestíku květu) *; Volně na šupinách šišky; Na spodní straně listů ve výtrusnicích; Na příchytných vláknech
+ABCD; 1; Co je hlavním rozmnožovacím orgánem krytosemenných rostlin?; Květ *; Šiška; Výtrusnice; Oddenek
+ABCD; 1; Na jaké dvě skupiny dělíme krytosemenné rostliny podle počtu děloh v semeni?; Jednoděložné a dvouděložné *; Nahosemenné a výtrusné; Jehličnaté a listnaté; Byliny a řasy
+ABCD; 1; Jakou žilnatinu listů mají obvykle jednoděložné rostliny (např. tulipán, pšenice, tráva)?; Souběžnou *; Zpeřenou nebo dlanitou (síťnatou); Nemají žádné žilky; Kruhovou
+ABCD; 1; Jakou žilnatinu listů mají obvykle dvouděložné rostliny (např. lípa, jabloň, pampeliška)?; Zpeřenou nebo dlanitou *; Souběžnou; Žádnou; Pouze jednu střední žilku bez větvení
+ABCD; 1; Jak se nazývá děj, při kterém zelené rostliny za pomoci slunečního světla vyrábějí cukry a kyslík?; Fotosyntéza *; Dýchání; Klíčení; Opylení
+ABCD; 1; Které zelené barvivo v rostlinách zachycuje sluneční energii potřebnou pro fotosyntézu?; Chlorofyl (listová zeleň) *; Hemoglobin; Karoten; Melanin
+ABCD; 1; Ve kterých buněčných tělíscích (organelách) rostlinné buňky probíhá fotosyntéza?; V chloroplastech *; V jádře; V buněčné stěně; Ve vakuole
+ABCD; 1; Jaké dvě látky potřebuje rostlina jako vstupní suroviny pro fotosyntézu?; Oxid uhličitý a vodu *; Kyslík a cukr; Dusík a olej; Sůl a kyslík
+ABCD; 1; Jaké dvě látky vznikají jako produkty fotosyntézy?; Cukr (glukóza) a kyslík *; Oxid uhličitý a voda; Minerální soli a dusík; Pyl a nektar
+ABCD; 1; Který plyn uvolňují zelené rostliny při fotosyntéze do ovzduší (je nezbytný pro dýchání živočichů i lidí)?; Kyslík *; Oxid uhličitý; Metan; Oxid uhelnatý
+ABCD; 1; Kdy probíhá v rostlinách fotosyntéza?; Pouze na světle *; Pouze v noci ve tmě; Nepřetržitě ve dne i v noci; Pouze v zimě pod sněhem
+ABCD; 1; Kterými drobnými otvory v pokožce listů přijímá rostlina oxid uhličitý a uvolňuje kyslík a vodní páru?; Průduchy *; Kořenovým vlášením; Cévními svazky; Letokruhy
+ABCD; 1; Kudy rostlina přijímá vodu a rozpuštěné minerální látky z půdy?; Kořenem (kořenovým vlášením) *; Listy; Květy; Kůrou kmene
+ABCD; 1; Jak se nazývá děj, při kterém rostlina přijímá kyslík, rozkládá cukry (získává energii pro život) a vydechuje oxid uhličitý?; Dýchání *; Fotosyntéza; Opylení; Hnojení
+ABCD; 1; Kdy rostliny dýchají?; Nepřetržitě ve dne i v noci *; Pouze v noci; Pouze na přímém slunci; Rostliny vůbec nedýchají
+ABCD; 1; Který plyn rostliny spotřebovávají při dýchání?; Kyslík *; Oxid uhličitý; Vodík; Helium
+ABCD; 1; Který plyn rostliny vydechují při dýchání?; Oxid uhličitý *; Kyslík; Dusík; Ozón
+ABCD; 1; Proč se nedoporučuje mít v malé nevětrané ložnici na noc velké množství pokojových rostlin?; V noci neprobíhá fotosyntéza a rostliny pouze dýchají (spotřebovávají kyslík a vydechují oxid uhličitý) *; V noci vyrábějí příliš mnoho kyslíku; V noci přitahují blesky; V noci rostliny přestávají dýchat
+ABCD; 1; Jaký je hlavní rozdíl mezi fotosyntézou a dýcháním rostlin?; Při fotosyntéze se kyslík uvolňuje a cukr vzniká, při dýchání se kyslík spotřebovává a cukr rozkládá *; Oba děje jsou úplně stejné; Fotosyntéza probíhá v kořenech a dýchání jen v květech; Dýchání probíhá jen u stromů a fotosyntéza jen u řas
+ABCD; 1; Co znamená pojem autotrofní výživa, kterou mají zelené rostliny?; Rostliny si dokážou samy vyrobit organické látky (cukry) z látek anorganických pomocí světla *; Rostliny se živí lovem drobného hmyzu; Rostliny musí přijímat hotovou potravu od jiných organismů; Rostliny nepotřebují ke svému životu vodu
+ABCD; 1; Která část rostliny je hlavním místem, kde probíhá fotosyntéza?; List *; Kořen; Květ; Semeno
+ABCD; 1; Jak se nazývá vypařování vody z povrchu listů rostlin (pomáhá nasávat vodu z kořenů a ochlazuje rostlinu)?; Transpirace (výpar) *; Fotosyntéza; Klíčení; Oplození
+ABCD; 1; Co se stane s pokojovou rostlinou, když ji zavřeme do úplné tmy (např. do skříně)?; Zastaví se fotosyntéza, rostlina zežloutne (ztratí chlorofyl) a časem zahyne *; Začne růst dvakrát rychleji; Začne vyrábět více kyslíku; Promění se v houbu

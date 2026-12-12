@@ -1,0 +1,35 @@
+PREDMET;Přírodopis
+TRIDA;7
+NADPIS;Přírodopis 7. ročník – Savci (stavba těla, rozmnožování a systémy)
+
+[VARIANTA A]
+ABCD; 1; Čím je pokryto tělo většiny savců?; Srstí (chlupy) *; Peřím; Šupinami; Slizkou kůží
+ABCD; 1; Čím samice savců vyživují svá mláďata po narození?; Mateřským mlékem z mléčných žláz *; Pouze natráveným hmyzem; Zelenými řasami; Samice savců mláďata vůbec nekrmí
+ABCD; 1; Jakou tělesnou teplotu mají savci?; Stálou (teplokrevní živočichové) *; Proměnlivou podle teploty okolí; Vždy přesně 10 °C; V zimě klesá pod bod mrazu
+ABCD; 1; Kolik krčních obratlů má téměř každý savec (od myši až po žirafu)?; Sedm *; Dva; Dvacet; Padesát
+ABCD; 1; Jaký sval odděluje dutinu hrudní od dutiny břišní a pomáhá savcům při dýchání?; Bránice *; Dvojhlavý sval pažní; Sval krejčovský; Žádný takový sval savci nemají
+ABCD; 1; Čím dýchají všichni savci (včetně velryb a delfínů)?; Plicními sklípky (plicemi) *; Žábrami; Celým povrchem těla; Vzdušnicemi
+ABCD; 1; Jak se nazývají dva druhy srsti u savců – jemná spodní vrstva a delší krycí chlupy?; Podsada a pesíky *; Prachové a obrysové peří; Šupiny a krunýř; Ostny a kopyta
+ABCD; 1; Který orgán u placentálních savců vyživuje zárodek v těle matky během březosti?; Placenta (plodové lůžko) *; Žaludek; Slezina; Žlučník
+ABCD; 1; Jak se nazývají tři drobné sluchové kůstky ve středním uchu savců?; Kladívko, kovadlinka a třmínek *; Holenní, lýtková a stehenní; Lopatk, klíční a hrudní; Temenní, čelní a týlní
+ABCD; 1; Na jaké tři hlavní skupiny dělíme savce podle způsobu rozmnožování a vývinu mláďat?; Vejcorodé, vačnatce a placentály *; Ptáky, plazy a obojživelníky; Bylinožravce, masožravce a všežravce; Vodní, suchozemské a létající
+ABCD; 1; Kteří dva savci patří mezi vejcorodé (kladou vejce, ale mláďata pak kojí mlékem)?; Ptakopysk podivný a ježura australská *; Klokan rudý a koala medvídkovitý; Netopýr velký a krtek obecný; Velryba grónská a delfín skákavý
+ABCD; 1; Kde žijí přirozeně všichni vejcorodí savci (ptakopysk a ježura)?; V Austrálii a na Nové Guineji *; V Evropě a v Severní Americe; V Antarktidě; V České republice
+ABCD; 1; Proč se vačnatcům (např. klokanovi nebo koale) říká vačnatci?; Mláďata se rodí velmi nedokonale vyvinutá a dovyvíjejí se v kožním vaku na břiše matky *; Nosí si v tlamě kožený vak na zásoby jídla; Žijí pouze ve spacích vacích; Nemají vůbec žádné mléčné žlázy
+ABCD; 1; Který vačnatec se živí téměř výhradně listy blahovičníku (eukalyptu)?; Koala medvídkovitý *; Klokan obrovský; Vačice virginská; Ježura australská
+ABCD; 1; Který hmyzožravec má tělo pokryté bodlinami a v zimě upadá do pravého zimního spánku?; Ježek západní (a východní) *; Krtek obecný; Rejsek obecný; Veverka obecná
+ABCD; 1; Který hmyzožravec žije pod zemí a má přední končetiny přeměněné v široké hrabavé lopatky?; Krtek obecný *; Netopýr ušatý; Zajíc polní; Křeček polní
+ABCD; 1; Který drobný hmyzožravec patří k nejmenším savcům na světě a má protáhlý rypáček?; Rejsek obecný *; Jezevec lesní; Rys ostrovid; Bobr evropský
+ABCD; 1; Kteří savci jako jediní dokážou aktivně létat pomocí kožní blány natažené mezi prsty předních končetin?; Letouni (netopýři a kaloni) *; Poletušky; Veverky; Vrabci
+ABCD; 1; Jak se jmenuje schopnost netopýrů orientovat se ve tmě pomocí odrazu ultrazvukových vln?; Echolokace *; Fotosyntéza; Hibernace; Mimikry
+ABCD; 1; Co je nejtypičtějším znakem chrupu hlodavců (např. myši, veverky, bobra)?; Dva páry dlátovitých řezáků bez kořenů, které neustále dorůstají *; Mohutné špičáky na trhání masa; Hlodavci nemají žádné zuby; Mají jen stoličky
+ABCD; 1; Který náš největší hlodavec staví na vodních tocích hráze a hrady z větví?; Bobr evropský *; Křeček polní; Sysel obecný; Plch velký
+ABCD; 1; Který hlodavec má huňatý ocas, skáče po stromech a živí se semeny šišek, ořechy i houbami?; Veverka obecná *; Krtek obecný; Netopýr hvízdavý; Zajíc polní
+ABCD; 1; Který hlodavec si v lícních torbách nosí zásoby obilí do podzemní nory a na zimu upadá do spánku?; Křeček polní *; Srnec obecný; Liška obecná; Vydra říční
+ABCD; 1; Jaký je hlavní rozdíl v chrupu mezi hlodavci (např. myš) a zajícovci (zajíc polní, králík divoký)?; Zajícovci mají v horní čelisti za velkými řezáky ještě jeden pár malých řezáků *; Zajícovci mají ostré špičáky jako vlk; Hlodavci mají kly jako slon; Zajícovci nemají žádné řezáky
+ABCD; 1; Jak se od sebe liší mláďata zajíce polního a králíka divokého při narození?; Zajíčata se rodí osrstěná a vidoucí, králíčata holá a slepá *; Zajíčata se rodí slepá, králíčata vidoucí; Obě mláďata se líhnou z vajec; Zajíčata žijí pod zemí v norách
+ABCD; 1; Jak se nazývají silné zuby šelem (např. psa, vlka, kočky), které slouží k uchopení a usmrcení kořisti?; Špičáky *; Řezáky; Kly; Mléčné zuby
+ABCD; 1; Která psovitá šelma je předkem psa domácího a žije ve smečkách?; Vlk obecný *; Liška obecná; Rys ostrovid; Kuna lesní
+ABCD; 1; Která naše nejrozšířenější psovitá šelma má rezavou srst, huňatý ocas s bílou špičkou a loví hlavně hraboše?; Liška obecná *; Jezevec lesní; Vydra říční; Lasice kolčava
+ABCD; 1; Která kočkovitá šelma žije v našich horách, má štětičky chlupů na uších a skvrnitou srst?; Rys ostrovid *; Lev pustinný; Gepard štíhlý; Vlk obecný
+ABCD; 1; Která naše největší lasicovitá šelma má na hlavě typické bílé a černé pruhy a vyhrabává si rozsáhlé nory?; Jezevec lesní *; Kuna skalní; Vydra říční; Hranostaj
