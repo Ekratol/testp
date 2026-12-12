@@ -1,0 +1,41 @@
+PREDMET;Přírodopis
+TRIDA;9
+NADPIS;Přírodopis 9. ročník – Minerály (sloučeniny, stupnice tvrdosti a suroviny)
+
+[VARIANTA A]
+ABCD; 1; Který minerál má v Mohsově stupnici tvrdosti číslo 1 (je nejměkčí a lze do něj rýpat nehtem)?; Mastek *; Sůl kamenná; Křemen; Korund
+ABCD; 1; Který minerál má v Mohsově stupnici tvrdosti číslo 2 a vyrábí se z něj sádra?; Sádrovec *; Mastek; Kalcit; Fluorid
+ABCD; 1; Který minerál má v Mohsově stupnici tvrdosti číslo 3 a reaguje s kyselinou chlorovodíkovou (šumí)?; Kalcit *; Křemen; Živec; Sádrovec
+ABCD; 1; Který minerál má v Mohsově stupnici tvrdosti číslo 4 a využívá se v optice a k výrobě kyseliny fluorovodíkové?; Fluorit (kazivec) *; Apatit; Topaz; Mastek
+ABCD; 1; Který minerál má v Mohsově stupnici tvrdosti číslo 5 a tvoří základ zubní skloviny a kostí?; Apatit *; Kalcit; Křemen; Korund
+ABCD; 1; Který minerál má v Mohsově stupnici tvrdosti číslo 6 a je nejrozšířenějším nerostem zemské kůry?; Živec (ortoklas) *; Sádrovec; Halit; Pyrit
+ABCD; 1; Který minerál má v Mohsově stupnici tvrdosti číslo 7 a rýpe do skla?; Křemen *; Kalcit; Mastek; Apatit
+ABCD; 1; Který minerál má v Mohsově stupnici tvrdosti číslo 8 a je vyhledávaným drahým kamenem?; Topaz *; Křemen; Sádrovec; Fluorit
+ABCD; 1; Který minerál má v Mohsově stupnici tvrdosti číslo 9 a patří k němu drahokamy rubín a safír?; Korund *; Topaz; Křemen; Živec
+ABCD; 1; Který minerál z Mohsovy stupnice tvrdosti NENÍ sloučeninou dvou a více prvků (tvoří ho jen uhlík)?; Diamant (tvrdost 10) *; Křemen (tvrdost 7); Korund (tvrdost 9); Kalcit (tvrdost 3)
+ABCD; 1; Jak se odborně nazývá sůl kamenná (chlorid sodný), kterou používáme v kuchyni?; Halit *; Kalcit; Pyrit; Galenit
+ABCD; 1; Z jakých dvou chemických prvků se skládá halit (sůl kamenná)?; Ze sodíku a chloru *; Z vápníku a uhlíku; Ze železa a síry; Z křemíku a kyslíku
+ABCD; 1; Který nerost je hlavní surovinou pro výrobu vápna, cementu a omítek (tvoří vápenec)?; Kalcit *; Křemen; Galenit; Sfalerit
+ABCD; 1; Z jakých tří prvků se skládá kalcit (uhličitan vápenatý)?; Z vápníku, uhlíku a kyslíku *; Ze sodíku, chloru a vodíku; Ze železa, síry a kyslíku; Z olova, síry a kyslíku
+ABCD; 1; Která jemnozrnná bílá odrůda sádrovce se používá k výrobě sošek a ozdobných předmětů?; Alabastr *; Růženín; Malachit; Smaragd
+ABCD; 1; Jak se nazývá průhledná a bezbarvá odrůda křemene?; Křišťál *; Ametyst; Citrín; Záhněda
+ABCD; 1; Z jakých dvou prvků je složen křemen (oxid křemičitý)?; Z křemíku a kyslíku *; Z vápníku a kyslíku; Z hliníku a kyslíku; Ze železa a síry
+ABCD; 1; Který nerost je základní surovinou pro výrobu skla?; Křemen *; Kalcit; Mastek; Galenit
+ABCD; 1; Z jakých dvou prvků je složen korund (oxid hlinitý)?; Z hliníku a kyslíku *; Z křemíku a kyslíku; Ze železa a kyslíku; Z olova a síry
+ABCD; 1; Jak se nazývá červená drahokamová odrůda korundu?; Rubín *; Safír; Smaragd; Ametyst
+ABCD; 1; Jak se nazývá modrá drahokamová odrůda korundu?; Safír *; Rubín; Citrín; Malachit
+ABCD; 1; Který minerál zlatožluté barvy s kovovým leskem se přezdívá „kočičí zlato“?; Pyrit *; Chalkopyrit; Galenit; Halit
+ABCD; 1; Která důležitá chemická sloučenina se vyrábí z pyritu (sirníku železnatého)?; Kyselina sírová *; Kuchyňská sůl; Sádra; Sklo
+ABCD; 1; Který minerál (oxid železitý) má červenohnědý vryp a je významnou železnou rudou?; Hematit (krevel) *; Galenit; Kalcit; Mastek
+ABCD; 1; Která železná ruda má výrazné magnetické vlastnosti (přitahuje střelku kompasu)?; Magnetit (magnetovec) *; Sádrovec; Fluorit; Halit
+ABCD; 1; Který velmi měkký, mastný nerost se používá k výrobě dětských zásypů a pudrů?; Mastek *; Křemen; Korund; Topaz
+ABCD; 1; Který minerál ze skupiny křemičitanů je dokonale štěpný na tenké pružné lístky a slouží jako tepelný a elektrický izolant?; Slída (muskovit / biotit) *; Kalcit; Halit; Sádrovec
+ABCD; 1; Který minerál (oxid cíničitý) je hlavní rudou cínu (těžil se např. v Krušných horách)?; Kasiterit (cínovec) *; Galenit; Sfalerit; Halit
+ABCD; 1; Který radioaktivní minerál (oxid uraničitý) se těžil v Jáchymově a na Příbramsku?; Uraninit (smolinec) *; Pyrit; Kalcit; Sádrovec
+ABCD; 1; Který český tmavě červený drahokam (křemičitan) je proslulý po celém světě?; Český granát (pyrop) *; Rubín; Ametyst; Malachit
+ABCD; 1; Který nerost je hlavní surovinou pro výrobu fosforečných hnojiv?; Apatit *; Halit; Mastek; Galenit
+ABCD; 1; Který minerál ze stupnice tvrdosti je tvrdší než živec (6), ale měkčí než topaz (8)?; Křemen (tvrdost 7) *; Kalcit (tvrdost 3); Apatit (tvrdost 5); Mastek (tvrdost 1)
+ABCD; 1; Co se stane, když zkusíte rýpnout křemenem (7) do skla (tvrdost asi 5)?; Křemen sklo poškrábe *; Sklo poškrábe křemen; Ani jeden materiál se nepoškrábe; Křemen se rozpustí
+ABCD; 1; Do které skupiny minerálů patří kalcit a malachit?; Uhličitany *; Sulfidy; Halogenidy; Prvky
+ABCD; 1; Do které skupiny minerálů patří pyrit, galenit a sfalerit (sloučeniny se sírou)?; Sulfidy *; Oxidy; Uhličitany; Sírany
+ABCD; 1; Do které skupiny minerálů patří křemen, korund a hematit (sloučeniny s kyslíkem)?; Oxidy *; Sulfidy; Halogenidy; Sírany
